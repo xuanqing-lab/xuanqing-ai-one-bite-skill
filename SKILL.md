@@ -1,9 +1,9 @@
 ---
-name: daily-ai-bite
-description: 生成「每天吃透一个AI知识点」系列的小红书图文帖子。用户给定 Day 编号和话题关键词，按固定模板输出正文。当用户提到「每天吃透」「AI知识点」「Day XX」「吃透一个」「AI科普」「小红书AI内容」或要求生成 AI 概念科普类小红书内容时，必须使用此技能。
+name: xuanqing-ai-one-bite
+description: 玄清「一口吃透AI」系列 — 生成小红书AI知识点科普帖子。用户给定 Day 编号和话题关键词，按固定模板输出正文。当用户提到「每天吃透」「AI知识点」「Day XX」「吃透一个」「AI科普」「小红书AI内容」「一口吃透」或要求生成 AI 概念科普类小红书内容时，必须使用此技能。
 ---
 
-# 每天吃透一个AI知识点
+# 玄清「一口吃透AI」系列
 
 ## 核心设计哲学
 
@@ -64,7 +64,7 @@ description: 生成「每天吃透一个AI知识点」系列的小红书图文�
 
 默认保存到 workspace：
 ```
-workspace/ai-bite-output/day-XX/
+workspace/xuanqing-ai-one-bite/day-XX/
 └── post.md          # 小红书正文
 ```
 

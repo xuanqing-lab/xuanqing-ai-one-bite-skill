@@ -1,6 +1,6 @@
-# 每天吃透一个AI知识点
+# 玄清「一口吃透AI」
 
-一个帮你生成「每天吃透一个AI知识点」系列小红书帖子的 OpenClaw Skill。
+一个帮你生成「一口吃透AI」系列小红书帖子的 OpenClaw Skill，by 玄清（xuanqing）。
 
 ## 这是什么
 
@@ -11,10 +11,14 @@
 ## 安装
 
 ```bash
-openclaw skills install daily-ai-bite
+openclaw skills install xuanqing-ai-one-bite
 ```
 
-或手动克隆到 `~/.openclaw/skills/` 目录下。
+或手动克隆到 `~/.openclaw/skills/` 目录下：
+
+```bash
+git clone https://github.com/xuanqing-95/xuanqing-ai-one-bite-skill.git ~/.openclaw/skills/xuanqing-ai-one-bite
+```
 
 ## 使用方式
 
@@ -23,6 +27,7 @@ openclaw skills install daily-ai-bite
 - `每天吃透一个AI知识点｜Token`
 - `帮我生成 Day 05，话题是 Temperature`
 - `每天吃透一个AI知识点｜RAG 是什么`
+- `一口吃透AI｜Prompt`
 
 AI 会按模板生成一篇完整的小红书正文，包含：
 - 标题（20字以内）
@@ -57,9 +62,13 @@ AI 会按模板生成一篇完整的小红书正文，包含：
 
 ## 输出路径
 
-默认保存到 `workspace/ai-bite-output/day-XX/post.md`。
+默认保存到 `workspace/xuanqing-ai-one-bite/day-XX/post.md`。
 
 如果用户指定了 Obsidian vault 路径，会保存到 vault 的 `小红书/articles/` 目录下。
+
+## 作者
+
+**玄清（xuanqing）** — [GitHub](https://github.com/xuanqing-95)
 
 ## 许可证
 
