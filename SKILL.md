@@ -65,7 +65,7 @@ description: 玄清「一口吃透AI」系列 — 生成小红书AI知识点科�
 默认保存到 workspace：
 ```
 workspace/xuanqing-ai-one-bite/day-XX/
-└── post.md          # 小红书正文
+└── post.md          # 小红书正文（含 YAML front matter）
 ```
 
 如果用户指定了 Obsidian vault 路径，则保存到：
@@ -76,6 +76,40 @@ workspace/xuanqing-ai-one-bite/day-XX/
 - 目录名格式：`YYYY-MM-DD-每天吃透AI知识点-关键词`（如 `2026-06-08-每天吃透AI知识点-Top-P`）
 - 日期用当天实际日期
 - 关键词与标题中的关键词一致
+
+#### post.md 文件格式
+
+文件必须包含 YAML front matter，人可直接阅读正文，程序可解析结构化字段：
+
+```markdown
+---
+day: 1
+keyword: Prompt
+category: 感知层
+date: 2026-06-09
+tags: [每天吃透一个AI知识点, AI学习, Prompt]
+word_count: 856
+---
+
+Day 01 每天吃透一个AI知识点｜Prompt
+
+（正文内容...）
+
+#每天吃透一个AI知识点 #AI学习 #Prompt
+```
+
+**front matter 字段说明**：
+
+| 字段 | 类型 | 说明 |
+|------|------|------|
+| `day` | number | Day 编号 |
+| `keyword` | string | 当天知识点关键词（与标题一致） |
+| `category` | string | 所属圈层：感知层/使用层/工具层/构建层/思维层 |
+| `date` | string | 生成日期，格式 YYYY-MM-DD |
+| `tags` | string[] | 标签数组（不含 #） |
+| `word_count` | number | 正文 + 标签总字数 |
+
+**注意**：front matter 之后、正文之前保留一个空行。正文开头直接是标题行，不重复 front matter 中的信息。
 
 ## 写作风格
 
